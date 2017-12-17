@@ -21,10 +21,12 @@ Each entry has the following attributes:
 * _is_cnpj_: boolean, tells if _cpf_ is a CNPJ
 * _name_: string, generic
 
+### Access verbs and locations
 
 The following locations and http verbs are recognized:
 
-### GET /cpfs
+**GET /cpfs**
+
 Retrieval of all collection in json format.
 
 ```
@@ -40,7 +42,7 @@ Server: nginx/1.13.7
     "data": [
         {
             "blacklisted": true,
-            "comment": "Rafael would be a great team member for Neoway!",
+            "comment": "",
             "cpf": "24603682832",
             "id": "5a3322767de86c00071ac933",
             "is_cnpj": false,
@@ -48,20 +50,32 @@ Server: nginx/1.13.7
         },
         {
             "blacklisted": false,
-            "comment": "Lets hire Rafael",
+            "comment": "",
             "cpf": "28234170000150",
             "id": "5a33228f7de86c00071ac934",
             "is_cnpj": true,
             "name": ""
-        },
-        {
-            "blacklisted": false,
-            "comment": "Rafael, this is the right guy for us",
-            "cpf": "02259449956",
-            "id": "5a36ef5b07d3e500087a47b5",
-            "is_cnpj": false,
-            "name": "Rafael Lorandi"
         }
     ]
 }
 ```
+
+**GET /cpfs/{id}**
+
+Get an entry by `id` attribute.
+
+**GET /cpfs/by_cpf/{cpf}**
+
+Get an entry by `cpf` attribute.
+
+**POST /cpfs**
+
+Create a new entry. `cpf` attribute must be unique.
+
+**DELETE /cpfs/{id}**
+
+Delete an entry by `id` attribute.
+
+**PUT /cpfs/{id}**
+
+Update an entry by `id` attribute.
