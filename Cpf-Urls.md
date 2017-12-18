@@ -104,4 +104,15 @@ Interpretation of the above values ([source](https://easyengine.io/tutorials/ngi
 * _Writing_ – nginx reads request body, processes request, or writes response to a client.
 * _Waiting_ – keep-alive connections, actually it is active – (reading + writing). This value depends on keepalive-timeout.
 
+## Access point: /
+
+This downloads the frontend application to your browser and starts it. The frontend is a single page application that connects to the `/cpfs` Rest service for retrieval and update of values.
+
+![Screenshot of cpf frontend](https://github.com/coolparadox/nw-chlg/raw/master/doc/frontend_screenshot.png)
+
+The frontend allows to read, add, delete, edit, blacklist and search CPFs and CNPJ values, relying in the backend for validation.
+
+
+
+
 
