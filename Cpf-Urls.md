@@ -79,3 +79,29 @@ Delete an entry by `id` attribute.
 **PUT /cpfs/{id}**
 
 Update an entry by `id` attribute.
+
+## Access point: /status
+
+This Url shows statistics from the web server (nginx service):
+
+Information is retrieved in plain text and has the following format:
+
+```
+Active connections: 1 
+server accepts handled requests
+ 20 20 58 
+Reading: 0 Writing: 1 Waiting: 0
+```
+
+Interpretation of the above values ([source](https://easyengine.io/tutorials/nginx/status-page/)):
+
+* _Active connections_ – Number of all open connections. This doesn’t mean number of users. A single user, for a single pageview can open many concurrent connections to your server.
+* _Server accepts handled requests_ – This shows three values:
+  1. Total accepted connections.
+  2. Total handled connections. Usually first 2 values are same.
+  3. Number of handles requests. This is usually greater than second value.
+* _Reading_ – nginx reads request header.
+* _Writing_ – nginx reads request body, processes request, or writes response to a client.
+* _Waiting_ – keep-alive connections, actually it is active – (reading + writing). This value depends on keepalive-timeout.
+
+
