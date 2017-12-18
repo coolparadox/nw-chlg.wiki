@@ -110,7 +110,7 @@ This downloads the frontend application to your browser and starts it. The front
 
 ![Screenshot of cpf frontend](https://github.com/coolparadox/nw-chlg/raw/master/doc/frontend_screenshot.png)
 
-The frontend allows to read, add, delete, edit, blacklist and search CPFs and CNPJ values, relying in the backend for validation.
+The frontend allows to read, add, delete, edit, blacklist and search CPFs and CNPJ values, relying in the backend for updates and validation.
 
 
 
